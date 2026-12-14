@@ -1,14 +1,14 @@
-# Vaccine Statement Library
+# Vaccine Statement Library (vacforall.com)
 
-The 20 CDC Vaccine Information Statements (VIS) in one website. It is available in English, Spanish, Chinese (Simplified), Vietnamese, Korean and Japanese.
+The 33 CDC Vaccine Information Statements (VIS) in one website. It is available in English, Spanish, Chinese (Simplified), Vietnamese, Korean and Japanese.
 
 ## What's in this folder
 
 | File or folder | What it is |
 |---|---|
 | `index.html` | The whole website: all text in 6 languages, search and styling, in one file |
-| `img/` | The 20 illustrations, one for each vaccine page (compressed WebP) |
-| `pdfs/` | The 20 original CDC VIS PDFs (English). Each page's PDF download link points here |
+| `img/` | The 20 illustrations used on the vaccine pages (compressed WebP) |
+| `pdfs/` | The 33 original CDC VIS PDFs (English). Each page's PDF download link points here |
 | `README.md` | This file |
 
 Keep `index.html`, `img/` and `pdfs/` together at the top level of the repository.
